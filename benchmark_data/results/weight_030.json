@@ -1,0 +1,3592 @@
+{
+  "documents": 130,
+  "chunks": 380,
+  "question_count": 40,
+  "top_k": 5,
+  "hybrid_candidate_limit": 10,
+  "semantic_weight": 0.3,
+  "keyword_strategy": "weighted_lexical",
+  "dataset": "benchmark_data/evaluation_100/questions.json",
+  "methods": {
+    "keyword": {
+      "summary": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.8875,
+        "ndcg_at_5": 0.917,
+        "hit_rate_at_5": 1.0,
+        "p50_ms": 31.32,
+        "p95_ms": 34.85,
+        "mean_ms": 31.6,
+        "empty_results": 0
+      },
+      "questions": [
+        {
+          "question_id": "Q0001",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 44.60000000108266,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            343,
+            344,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            343
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0002",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 31.753541999933077,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            210,
+            209,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            209
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0003",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 30.487708001601277,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            187,
+            188,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0004",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 30.14979200088419,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            369,
+            370,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            369
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0005",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 28.640999997151084,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            251,
+            252,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            251
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0006",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 30.222708999644965,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            244,
+            243,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            243
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0007",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 29.345167000428773,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            237,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            237
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0008",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 30.57295799953863,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            215,
+            216,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            215
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0009",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 39.286334002099466,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            370,
+            369,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            369
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0010",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 29.454791998432484,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            207,
+            208,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            207
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0011",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 29.132666997611523,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            353,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            353
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0012",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 28.768084001058014,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            319,
+            320,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            319
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0013",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 29.87362500061863,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            203,
+            204,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            203
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0014",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 28.579416997672524,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            331,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            331
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0015",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 29.610374996991595,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            289,
+            290,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            289
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0016",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 28.450750000047265,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            189,
+            190,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            189
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0017",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 29.48133300014888,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            187,
+            188,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0018",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 30.101374999503605,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            203,
+            204,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            203
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0019",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 30.49237499726587,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            235,
+            236,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            235
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0020",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 32.97016699798405,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            239,
+            240,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            239
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0021",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 32.274042001517955,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            309,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            309
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0022",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 31.82079100224655,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            335,
+            336,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            335
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0023",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 31.784916998731205,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            188,
+            187,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0024",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 33.428041999286506,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            323,
+            324,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            323
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0025",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 30.998709000414237,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            232,
+            231,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            231
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0026",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 31.436457997187972,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            363,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            363
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0027",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 32.29266700145672,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            347,
+            348,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            347
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0028",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 31.812041001103353,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            359,
+            360,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            359
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0029",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 32.480458001373336,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            287,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            287
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0030",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 30.158249999658437,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            237,
+            238,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            237
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0031",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 33.54037499957485,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            296,
+            295,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            295
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0032",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 34.616375000041444,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            332,
+            331,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            331
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0033",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 33.474500000011176,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            251,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            251
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0034",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 30.590791000577156,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            181,
+            182,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            181
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0035",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 31.638542001019232,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            375,
+            376,
+            13,
+            14,
+            15
+          ],
+          "relevant_chunk_ids": [
+            375
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0036",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 32.0644169987645,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            222,
+            221,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            221
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0037",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 31.197500000416767,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            360,
+            359,
+            182,
+            184,
+            186
+          ],
+          "relevant_chunk_ids": [
+            359
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0038",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 31.658457999583334,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            267,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            267
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0039",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 31.44770800281549,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            219,
+            220,
+            181,
+            183,
+            185
+          ],
+          "relevant_chunk_ids": [
+            219
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0040",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 33.123083998361835,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            235,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            235
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        }
+      ]
+    },
+    "semantic": {
+      "summary": {
+        "precision_at_5": 0.07,
+        "recall_at_5": 0.35,
+        "mrr_at_5": 0.2104,
+        "ndcg_at_5": 0.2454,
+        "hit_rate_at_5": 0.35,
+        "p50_ms": 10.28,
+        "p95_ms": 11.95,
+        "mean_ms": 10.22,
+        "empty_results": 0
+      },
+      "questions": [
+        {
+          "question_id": "Q0001",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 15.184332998614991,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            343,
+            357,
+            347,
+            373,
+            375
+          ],
+          "relevant_chunk_ids": [
+            343
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0002",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 10.512125001696404,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            283,
+            217,
+            369,
+            210,
+            329
+          ],
+          "relevant_chunk_ids": [
+            209
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0003",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 10.037625001132255,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            193,
+            191,
+            337,
+            361,
+            305
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0004",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 10.249582999676932,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            377,
+            373,
+            369,
+            367,
+            375
+          ],
+          "relevant_chunk_ids": [
+            369
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "ndcg_at_5": 0.5,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0005",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 10.66279099904932,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            191,
+            305,
+            193,
+            361,
+            337
+          ],
+          "relevant_chunk_ids": [
+            251
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0006",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 10.19720800104551,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            283,
+            278,
+            244,
+            320,
+            280
+          ],
+          "relevant_chunk_ids": [
+            243
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0007",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 9.90687500234344,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            40,
+            4,
+            99,
+            63,
+            70
+          ],
+          "relevant_chunk_ids": [
+            237
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0008",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 9.388625003339257,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            199,
+            217,
+            373,
+            357,
+            375
+          ],
+          "relevant_chunk_ids": [
+            215
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0009",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 9.488333998888265,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            359,
+            369,
+            283,
+            217,
+            218
+          ],
+          "relevant_chunk_ids": [
+            369
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0010",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 9.394417000294197,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            361,
+            337,
+            209,
+            193,
+            305
+          ],
+          "relevant_chunk_ids": [
+            207
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0011",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 9.0706670016516,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            40,
+            99,
+            4,
+            63,
+            70
+          ],
+          "relevant_chunk_ids": [
+            353
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0012",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 10.42408300054376,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            373,
+            377,
+            333,
+            319,
+            337
+          ],
+          "relevant_chunk_ids": [
+            319
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "ndcg_at_5": 0.43067655807339306,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0013",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 8.727750002435641,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            361,
+            209,
+            337,
+            193,
+            183
+          ],
+          "relevant_chunk_ids": [
+            203
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0014",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 8.772583998506889,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            40,
+            99,
+            4,
+            63,
+            70
+          ],
+          "relevant_chunk_ids": [
+            331
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0015",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 8.551832997909514,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            193,
+            337,
+            305,
+            361,
+            191
+          ],
+          "relevant_chunk_ids": [
+            289
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0016",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 9.120916998654138,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            209,
+            193,
+            191,
+            337,
+            305
+          ],
+          "relevant_chunk_ids": [
+            189
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0017",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 8.940042000176618,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            207,
+            187,
+            367,
+            327,
+            373
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0018",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 8.962500000052387,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            199,
+            217,
+            203,
+            281,
+            207
+          ],
+          "relevant_chunk_ids": [
+            203
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "ndcg_at_5": 0.5,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0019",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 8.869334000337403,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            235,
+            373,
+            377,
+            333,
+            227
+          ],
+          "relevant_chunk_ids": [
+            235
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0020",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 8.658541002660058,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            239,
+            281,
+            199,
+            243,
+            241
+          ],
+          "relevant_chunk_ids": [
+            239
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0021",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 8.812499996565748,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            40,
+            4,
+            99,
+            63,
+            70
+          ],
+          "relevant_chunk_ids": [
+            309
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0022",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 10.319666998839239,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            193,
+            337,
+            357,
+            361,
+            305
+          ],
+          "relevant_chunk_ids": [
+            335
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0023",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 10.168291999434587,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            283,
+            329,
+            217,
+            333,
+            206
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0024",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 10.319583001546562,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            373,
+            333,
+            193,
+            327,
+            363
+          ],
+          "relevant_chunk_ids": [
+            323
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0025",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 10.022541999205714,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            283,
+            232,
+            310,
+            231,
+            329
+          ],
+          "relevant_chunk_ids": [
+            231
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "ndcg_at_5": 0.43067655807339306,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0026",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 10.112500000104774,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            40,
+            4,
+            99,
+            63,
+            70
+          ],
+          "relevant_chunk_ids": [
+            363
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0027",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 10.42395900003612,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            357,
+            193,
+            337,
+            361,
+            305
+          ],
+          "relevant_chunk_ids": [
+            347
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0028",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 10.53245799994329,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            377,
+            373,
+            363,
+            359,
+            217
+          ],
+          "relevant_chunk_ids": [
+            359
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "ndcg_at_5": 0.43067655807339306,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0029",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 10.492374996829312,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            40,
+            99,
+            4,
+            63,
+            70
+          ],
+          "relevant_chunk_ids": [
+            287
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0030",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 10.86504100021557,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            193,
+            361,
+            337,
+            357,
+            305
+          ],
+          "relevant_chunk_ids": [
+            237
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0031",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 10.382542001025286,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            283,
+            310,
+            296,
+            278,
+            292
+          ],
+          "relevant_chunk_ids": [
+            295
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0032",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 10.910832999798004,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            333,
+            310,
+            320,
+            283,
+            329
+          ],
+          "relevant_chunk_ids": [
+            331
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0033",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 11.212625002372079,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            40,
+            4,
+            99,
+            63,
+            70
+          ],
+          "relevant_chunk_ids": [
+            251
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0034",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 11.09908299986273,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            199,
+            181,
+            373,
+            207,
+            217
+          ],
+          "relevant_chunk_ids": [
+            181
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0035",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 11.076540999056306,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            357,
+            361,
+            337,
+            193,
+            377
+          ],
+          "relevant_chunk_ids": [
+            375
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0036",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 10.92570800028625,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            222,
+            221,
+            283,
+            359,
+            329
+          ],
+          "relevant_chunk_ids": [
+            221
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0037",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 11.405207998905098,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            359,
+            217,
+            360,
+            320,
+            283
+          ],
+          "relevant_chunk_ids": [
+            359
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0038",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 10.796541999297915,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            40,
+            4,
+            99,
+            63,
+            70
+          ],
+          "relevant_chunk_ids": [
+            267
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0039",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 11.947040999075398,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            219,
+            281,
+            373,
+            199,
+            377
+          ],
+          "relevant_chunk_ids": [
+            219
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0040",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 12.009833000774961,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            4,
+            40,
+            99,
+            63,
+            34
+          ],
+          "relevant_chunk_ids": [
+            235
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        }
+      ]
+    },
+    "hybrid": {
+      "summary": {
+        "precision_at_5": 0.185,
+        "recall_at_5": 0.925,
+        "mrr_at_5": 0.8458,
+        "ndcg_at_5": 0.8664,
+        "hit_rate_at_5": 0.925,
+        "p50_ms": 41.44,
+        "p95_ms": 43.98,
+        "mean_ms": 41.7,
+        "empty_results": 0
+      },
+      "questions": [
+        {
+          "question_id": "Q0001",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 52.82312499912223,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            343,
+            183,
+            181,
+            195,
+            199
+          ],
+          "relevant_chunk_ids": [
+            343
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0002",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 44.65699999855133,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            210,
+            209,
+            190,
+            206,
+            200
+          ],
+          "relevant_chunk_ids": [
+            209
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0003",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 42.40833299991209,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            187,
+            193,
+            191,
+            183,
+            188
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0004",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 43.94158300056006,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            369,
+            189,
+            197,
+            199,
+            217
+          ],
+          "relevant_chunk_ids": [
+            369
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0005",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 42.89195899764309,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            251,
+            252,
+            191,
+            193,
+            13
+          ],
+          "relevant_chunk_ids": [
+            251
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0006",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 40.49608299828833,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            244,
+            243,
+            206,
+            204,
+            202
+          ],
+          "relevant_chunk_ids": [
+            243
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0007",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 43.04258300180663,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            237,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            237
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0008",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 40.78533299980336,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            215,
+            181,
+            199,
+            195,
+            189
+          ],
+          "relevant_chunk_ids": [
+            215
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0009",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 42.126374999497784,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            369,
+            370,
+            206,
+            218,
+            210
+          ],
+          "relevant_chunk_ids": [
+            369
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0010",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 39.73420799957239,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            207,
+            193,
+            191,
+            183,
+            208
+          ],
+          "relevant_chunk_ids": [
+            207
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0011",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 40.357541998673696,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            353,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            353
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0012",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 40.385750002315035,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            319,
+            193,
+            199,
+            197,
+            217
+          ],
+          "relevant_chunk_ids": [
+            319
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0013",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 41.61012500117067,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            203,
+            204,
+            183,
+            193,
+            191
+          ],
+          "relevant_chunk_ids": [
+            203
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0014",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 40.194125002017245,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            331,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            331
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0015",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 41.95116700066137,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            289,
+            193,
+            191,
+            160,
+            183
+          ],
+          "relevant_chunk_ids": [
+            289
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0016",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 39.46045900011086,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            189,
+            190,
+            193,
+            191,
+            160
+          ],
+          "relevant_chunk_ids": [
+            189
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0017",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 39.86566700041294,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            187,
+            181,
+            189,
+            183,
+            199
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0018",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 41.196875001332955,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            203,
+            183,
+            181,
+            199,
+            207
+          ],
+          "relevant_chunk_ids": [
+            203
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0019",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 39.62729200065951,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            235,
+            193,
+            199,
+            227,
+            231
+          ],
+          "relevant_chunk_ids": [
+            235
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0020",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 41.31487500126241,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            239,
+            199,
+            240,
+            217,
+            207
+          ],
+          "relevant_chunk_ids": [
+            239
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0021",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 39.147416999185225,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            309,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            309
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0022",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 42.50479100301163,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            335,
+            193,
+            191,
+            160,
+            336
+          ],
+          "relevant_chunk_ids": [
+            335
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0023",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 40.999332999490434,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            182,
+            206,
+            200,
+            202,
+            204
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0024",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 39.7129999983008,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            323,
+            183,
+            193,
+            181,
+            187
+          ],
+          "relevant_chunk_ids": [
+            323
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0025",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 41.6619579991675,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            232,
+            231,
+            222,
+            206,
+            204
+          ],
+          "relevant_chunk_ids": [
+            231
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0026",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 42.953083000611514,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            363,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            363
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0027",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 40.11858299782034,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            347,
+            193,
+            191,
+            348,
+            183
+          ],
+          "relevant_chunk_ids": [
+            347
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0028",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 42.47558299903176,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            359,
+            197,
+            199,
+            217,
+            207
+          ],
+          "relevant_chunk_ids": [
+            359
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0029",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 41.57483399831108,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            287,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            287
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0030",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 40.59520800001337,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            193,
+            191,
+            237,
+            238,
+            13
+          ],
+          "relevant_chunk_ids": [
+            237
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "ndcg_at_5": 0.5,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0031",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 42.51204100000905,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            296,
+            206,
+            204,
+            202,
+            214
+          ],
+          "relevant_chunk_ids": [
+            295
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0032",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 42.808374997548526,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            332,
+            194,
+            214,
+            206,
+            212
+          ],
+          "relevant_chunk_ids": [
+            331
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0033",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 41.27833399979863,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            251,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            251
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0034",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 40.23012499965262,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            181,
+            183,
+            187,
+            189,
+            199
+          ],
+          "relevant_chunk_ids": [
+            181
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0035",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 42.99583299871301,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            375,
+            193,
+            191,
+            376,
+            13
+          ],
+          "relevant_chunk_ids": [
+            375
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0036",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 41.30791600255179,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            222,
+            221,
+            202,
+            206,
+            232
+          ],
+          "relevant_chunk_ids": [
+            221
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0037",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 41.73316699962015,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            360,
+            359,
+            218,
+            202,
+            206
+          ],
+          "relevant_chunk_ids": [
+            359
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0038",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 42.08429099890054,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            267,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            267
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0039",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 41.74233300000196,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            219,
+            199,
+            181,
+            183,
+            189
+          ],
+          "relevant_chunk_ids": [
+            219
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0040",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 40.860875000362284,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            235,
+            181,
+            183,
+            185,
+            187
+          ],
+          "relevant_chunk_ids": [
+            235
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        }
+      ]
+    },
+    "hybrid_reranked": {
+      "summary": {
+        "precision_at_5": 0.195,
+        "recall_at_5": 0.975,
+        "mrr_at_5": 0.9208,
+        "ndcg_at_5": 0.9348,
+        "hit_rate_at_5": 0.975,
+        "p50_ms": 230.26,
+        "p95_ms": 239.51,
+        "mean_ms": 221.16,
+        "empty_results": 0
+      },
+      "questions": [
+        {
+          "question_id": "Q0001",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 234.29216699878452,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            343,
+            195,
+            217,
+            215,
+            183
+          ],
+          "relevant_chunk_ids": [
+            343
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0002",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 208.87783400030457,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            209,
+            210,
+            200,
+            190,
+            212
+          ],
+          "relevant_chunk_ids": [
+            209
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0003",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 231.60070800076937,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            187,
+            191,
+            183,
+            193,
+            188
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0004",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 237.49804200269864,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            209,
+            189,
+            369,
+            217,
+            211
+          ],
+          "relevant_chunk_ids": [
+            369
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "ndcg_at_5": 0.5,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0005",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 250.9027089981828,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            251,
+            191,
+            183,
+            193,
+            252
+          ],
+          "relevant_chunk_ids": [
+            251
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0006",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 209.98666699961177,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            243,
+            244,
+            240,
+            232,
+            222
+          ],
+          "relevant_chunk_ids": [
+            243
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0007",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 251.1846660017909,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            237,
+            181,
+            197,
+            195,
+            193
+          ],
+          "relevant_chunk_ids": [
+            237
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0008",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 238.9095830003498,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            215,
+            217,
+            199,
+            207,
+            201
+          ],
+          "relevant_chunk_ids": [
+            215
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0009",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 212.43637499719625,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            369,
+            370,
+            210,
+            218,
+            198
+          ],
+          "relevant_chunk_ids": [
+            369
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0010",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 230.0918750006531,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            207,
+            187,
+            183,
+            191,
+            193
+          ],
+          "relevant_chunk_ids": [
+            207
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0011",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 238.36454100091942,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            353,
+            195,
+            193,
+            197,
+            181
+          ],
+          "relevant_chunk_ids": [
+            353
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0012",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 230.41904199999408,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            320,
+            319,
+            219,
+            221,
+            199
+          ],
+          "relevant_chunk_ids": [
+            319
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0013",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 227.3007920011878,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            203,
+            183,
+            193,
+            191,
+            204
+          ],
+          "relevant_chunk_ids": [
+            203
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0014",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 233.37145799814607,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            331,
+            193,
+            191,
+            195,
+            181
+          ],
+          "relevant_chunk_ids": [
+            331
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0015",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 226.92316599932383,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            289,
+            191,
+            183,
+            193,
+            290
+          ],
+          "relevant_chunk_ids": [
+            289
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0016",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 227.45829099949333,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            189,
+            191,
+            183,
+            193,
+            190
+          ],
+          "relevant_chunk_ids": [
+            189
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0017",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 234.45116699804203,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            187,
+            183,
+            191,
+            181,
+            189
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0018",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 233.35845800102106,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            203,
+            201,
+            207,
+            199,
+            205
+          ],
+          "relevant_chunk_ids": [
+            203
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0019",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 231.91954100184375,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            235,
+            227,
+            219,
+            221,
+            231
+          ],
+          "relevant_chunk_ids": [
+            235
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0020",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 235.44562499955646,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            240,
+            239,
+            241,
+            219,
+            243
+          ],
+          "relevant_chunk_ids": [
+            239
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0021",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 230.4299589995935,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            309,
+            195,
+            181,
+            193,
+            197
+          ],
+          "relevant_chunk_ids": [
+            309
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0022",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 230.59674999967683,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            335,
+            193,
+            191,
+            183,
+            336
+          ],
+          "relevant_chunk_ids": [
+            335
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0023",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 112.0033750012226,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            190,
+            182,
+            198,
+            200,
+            206
+          ],
+          "relevant_chunk_ids": [
+            187
+          ],
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "hit_rate_at_5": 0.0
+        },
+        {
+          "question_id": "Q0024",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 227.6215419988148,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            323,
+            203,
+            181,
+            213,
+            183
+          ],
+          "relevant_chunk_ids": [
+            323
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0025",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 207.25316700190888,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            231,
+            232,
+            234,
+            228,
+            236
+          ],
+          "relevant_chunk_ids": [
+            231
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0026",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 233.53391700220527,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            363,
+            183,
+            197,
+            181,
+            195
+          ],
+          "relevant_chunk_ids": [
+            363
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0027",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 228.8118750002468,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            347,
+            193,
+            191,
+            183,
+            348
+          ],
+          "relevant_chunk_ids": [
+            347
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0028",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 234.6313750022091,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            360,
+            359,
+            219,
+            221,
+            223
+          ],
+          "relevant_chunk_ids": [
+            359
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0029",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 227.9584169991722,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            287,
+            181,
+            187,
+            195,
+            183
+          ],
+          "relevant_chunk_ids": [
+            287
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0030",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 227.79408399946988,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            237,
+            191,
+            183,
+            193,
+            238
+          ],
+          "relevant_chunk_ids": [
+            237
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0031",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 136.05904200085206,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            295,
+            296,
+            236,
+            232,
+            214
+          ],
+          "relevant_chunk_ids": [
+            295
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0032",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 131.23179199828883,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            331,
+            332,
+            212,
+            214,
+            194
+          ],
+          "relevant_chunk_ids": [
+            331
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0033",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 226.47700000015902,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            251,
+            181,
+            187,
+            189,
+            183
+          ],
+          "relevant_chunk_ids": [
+            251
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0034",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 233.42020799827878,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            181,
+            183,
+            193,
+            187,
+            197
+          ],
+          "relevant_chunk_ids": [
+            181
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0035",
+          "category": "retention",
+          "type": "direct",
+          "latency_ms": 231.59420800220687,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            375,
+            193,
+            191,
+            183,
+            376
+          ],
+          "relevant_chunk_ids": [
+            375
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0036",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 207.05345799797215,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            221,
+            222,
+            238,
+            228,
+            224
+          ],
+          "relevant_chunk_ids": [
+            221
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0037",
+          "category": "incident",
+          "type": "paraphrased",
+          "latency_ms": 205.58700000037788,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            359,
+            360,
+            222,
+            200,
+            218
+          ],
+          "relevant_chunk_ids": [
+            359
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0038",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 228.08420799992746,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            267,
+            181,
+            195,
+            189,
+            183
+          ],
+          "relevant_chunk_ids": [
+            267
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0039",
+          "category": "deployment",
+          "type": "paraphrased",
+          "latency_ms": 232.64366700095707,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            219,
+            223,
+            221,
+            229,
+            199
+          ],
+          "relevant_chunk_ids": [
+            219
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        },
+        {
+          "question_id": "Q0040",
+          "category": "rate_limit",
+          "type": "direct",
+          "latency_ms": 229.02137499841047,
+          "retrieved_count": 5,
+          "retrieved_chunk_ids": [
+            235,
+            181,
+            183,
+            195,
+            197
+          ],
+          "relevant_chunk_ids": [
+            235
+          ],
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "hit_rate_at_5": 1.0
+        }
+      ]
+    }
+  }
+}
