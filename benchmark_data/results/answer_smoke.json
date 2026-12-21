@@ -1,0 +1,279 @@
+{
+  "model": "qwen2.5:3b",
+  "semantic_weight": 0.1,
+  "top_k": 5,
+  "planned_questions": 5,
+  "completed_questions": 5,
+  "results": [
+    {
+      "id": "TEST-0031",
+      "question": "How quickly must an urgent service failure be acknowledged under OPS-0937?",
+      "answerable": true,
+      "expected_answer": "16 minutes",
+      "generated_answer": "Critical incidents under policy OPS-0937 must be acknowledged within 16 minutes.",
+      "expected_evidence": "Policy OPS-0937 requires critical incidents to be acknowledged within 16 minutes.",
+      "refused": false,
+      "references_valid": false,
+      "expected_evidence_cited": false,
+      "cited_sources": [],
+      "retrieved_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "26e3f0ec-19cc-49ff-9883-675d98f4d0d1",
+          "filename": "evaluation_policy_0937.txt",
+          "chunk_id": 2053,
+          "text": "NOVATECH SOLUTIONS - OPS-0937 Ownership and scope The Customer Operations department owns the Identity Service. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0937, operational records must be retained for 60 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0937 permits a maximum of 750 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0937 requires critical incidents to be acknowledged within 16 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0937, initial deployments receive 10 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0937 run every 4 hours. Recovery procedures must be tested before"
+        },
+        {
+          "citation": "[2]",
+          "document_id": "26e3f0ec-19cc-49ff-9883-675d98f4d0d1",
+          "filename": "evaluation_policy_0937.txt",
+          "chunk_id": 2054,
+          "text": "rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0937 run every 4 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 30 days under policy OPS-0937. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        },
+        {
+          "citation": "[3]",
+          "document_id": "09197c71-1567-4894-96d8-b9d3cab7aaff",
+          "filename": "evaluation_policy_0003.txt",
+          "chunk_id": 186,
+          "text": "and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0003 run every 8 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 30 days under policy OPS-0003. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        },
+        {
+          "citation": "[4]",
+          "document_id": "7faa1a80-99c0-4452-9ef9-b9c8698168cf",
+          "filename": "evaluation_policy_0006.txt",
+          "chunk_id": 192,
+          "text": "and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0006 run every 8 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 90 days under policy OPS-0006. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        },
+        {
+          "citation": "[5]",
+          "document_id": "6c9bb00b-863a-46cc-b76c-7d96d31b4c88",
+          "filename": "evaluation_policy_0002.txt",
+          "chunk_id": 184,
+          "text": "and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0002 run every 12 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 30 days under policy OPS-0002. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        }
+      ],
+      "latency_ms": 7313.18,
+      "manual_review": null
+    },
+    {
+      "id": "TEST-0082",
+      "question": "When rolling out a new release under OPS-0922, what share of live traffic receives it initially?",
+      "answerable": true,
+      "expected_answer": "10 percent",
+      "generated_answer": "I could not find that information in the uploaded documents.",
+      "expected_evidence": "Under policy OPS-0922, initial deployments receive 10 percent of production traffic.",
+      "refused": true,
+      "references_valid": false,
+      "expected_evidence_cited": false,
+      "cited_sources": [],
+      "retrieved_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "b37ad277-17f8-4f4d-8773-044f1e4624dd",
+          "filename": "evaluation_policy_0922.txt",
+          "chunk_id": 2024,
+          "text": "and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0922 run every 6 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 90 days under policy OPS-0922. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        },
+        {
+          "citation": "[2]",
+          "document_id": "b37ad277-17f8-4f4d-8773-044f1e4624dd",
+          "filename": "evaluation_policy_0922.txt",
+          "chunk_id": 2023,
+          "text": "NOVATECH SOLUTIONS - OPS-0922 Ownership and scope The Compliance department owns the Document Processing. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0922, operational records must be retained for 180 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0922 permits a maximum of 3550 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0922 requires critical incidents to be acknowledged within 7 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0922, initial deployments receive 10 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0922 run every 6 hours. Recovery procedures must be tested before major"
+        },
+        {
+          "citation": "[3]",
+          "document_id": "82ed0ef1-8b75-4307-ab18-a762c9a302f0",
+          "filename": "evaluation_policy_0008.txt",
+          "chunk_id": 195,
+          "text": "NOVATECH SOLUTIONS - OPS-0008 Ownership and scope The Customer Operations department owns the Recommendation Engine. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0008, operational records must be retained for 90 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0008 permits a maximum of 4150 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0008 requires critical incidents to be acknowledged within 12 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0008, initial deployments receive 20 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0008 run every 8 hours. Recovery procedures must be tested before"
+        },
+        {
+          "citation": "[4]",
+          "document_id": "09197c71-1567-4894-96d8-b9d3cab7aaff",
+          "filename": "evaluation_policy_0003.txt",
+          "chunk_id": 185,
+          "text": "NOVATECH SOLUTIONS - OPS-0003 Ownership and scope The Security department owns the Document Processing. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0003, operational records must be retained for 120 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0003 permits a maximum of 1700 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0003 requires critical incidents to be acknowledged within 7 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0003, initial deployments receive 15 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0003 run every 8 hours. Recovery procedures must be tested before major"
+        },
+        {
+          "citation": "[5]",
+          "document_id": "6c9bb00b-863a-46cc-b76c-7d96d31b4c88",
+          "filename": "evaluation_policy_0002.txt",
+          "chunk_id": 183,
+          "text": "NOVATECH SOLUTIONS - OPS-0002 Ownership and scope The Finance department owns the Model Registry. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0002, operational records must be retained for 180 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0002 permits a maximum of 4550 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0002 requires critical incidents to be acknowledged within 8 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0002, initial deployments receive 10 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0002 run every 12 hours. Recovery procedures must be tested before major"
+        }
+      ],
+      "latency_ms": 4665.76,
+      "manual_review": null
+    },
+    {
+      "id": "TEST-0129",
+      "question": "When rolling out a new release under OPS-0919, what share of live traffic receives it initially?",
+      "answerable": true,
+      "expected_answer": "15 percent",
+      "generated_answer": "I could not find that information in the uploaded documents.",
+      "expected_evidence": "Under policy OPS-0919, initial deployments receive 15 percent of production traffic.",
+      "refused": true,
+      "references_valid": false,
+      "expected_evidence_cited": false,
+      "cited_sources": [],
+      "retrieved_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "efe81e2e-5c91-4e60-9976-1460dc043cc9",
+          "filename": "evaluation_policy_0919.txt",
+          "chunk_id": 2018,
+          "text": "and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0919 run every 6 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 60 days under policy OPS-0919. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        },
+        {
+          "citation": "[2]",
+          "document_id": "efe81e2e-5c91-4e60-9976-1460dc043cc9",
+          "filename": "evaluation_policy_0919.txt",
+          "chunk_id": 2017,
+          "text": "NOVATECH SOLUTIONS - OPS-0919 Ownership and scope The Compliance department owns the Payments API. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0919, operational records must be retained for 30 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0919 permits a maximum of 2750 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0919 requires critical incidents to be acknowledged within 22 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0919, initial deployments receive 15 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0919 run every 6 hours. Recovery procedures must be tested before major"
+        },
+        {
+          "citation": "[3]",
+          "document_id": "82ed0ef1-8b75-4307-ab18-a762c9a302f0",
+          "filename": "evaluation_policy_0008.txt",
+          "chunk_id": 195,
+          "text": "NOVATECH SOLUTIONS - OPS-0008 Ownership and scope The Customer Operations department owns the Recommendation Engine. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0008, operational records must be retained for 90 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0008 permits a maximum of 4150 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0008 requires critical incidents to be acknowledged within 12 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0008, initial deployments receive 20 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0008 run every 8 hours. Recovery procedures must be tested before"
+        },
+        {
+          "citation": "[4]",
+          "document_id": "d1d8d26c-0284-4fb5-a6b2-96edef1a3d44",
+          "filename": "evaluation_policy_0007.txt",
+          "chunk_id": 193,
+          "text": "NOVATECH SOLUTIONS - OPS-0007 Ownership and scope The Data Engineering department owns the Data Warehouse. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0007, operational records must be retained for 120 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0007 permits a maximum of 800 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0007 requires critical incidents to be acknowledged within 15 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0007, initial deployments receive 25 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0007 run every 24 hours. Recovery procedures must be tested before"
+        },
+        {
+          "citation": "[5]",
+          "document_id": "09197c71-1567-4894-96d8-b9d3cab7aaff",
+          "filename": "evaluation_policy_0003.txt",
+          "chunk_id": 185,
+          "text": "NOVATECH SOLUTIONS - OPS-0003 Ownership and scope The Security department owns the Document Processing. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0003, operational records must be retained for 120 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0003 permits a maximum of 1700 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0003 requires critical incidents to be acknowledged within 7 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0003, initial deployments receive 15 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0003 run every 8 hours. Recovery procedures must be tested before major"
+        }
+      ],
+      "latency_ms": 4517.2,
+      "manual_review": null
+    },
+    {
+      "id": "UNKNOWN-0001",
+      "question": "What is the data retention period specified in OPS-9001?",
+      "answerable": false,
+      "expected_answer": "I could not find that information in the uploaded documents.",
+      "generated_answer": "The data retention period specified in OPS-9001 is 24 days, as stated in the document policy for the Fraud Detection system managed by Machine Learning.",
+      "expected_evidence": null,
+      "refused": false,
+      "references_valid": false,
+      "expected_evidence_cited": false,
+      "cited_sources": [],
+      "retrieved_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "a66cf4c9-7864-4c8e-aae1-c5fc7d58ad21",
+          "filename": "novatech_policy_003.txt",
+          "chunk_id": 16,
+          "text": "data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 8. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 9. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These"
+        },
+        {
+          "citation": "[2]",
+          "document_id": "5bacaff6-93a6-4ea4-8b81-d0d55e46d306",
+          "filename": "novatech_policy_009.txt",
+          "chunk_id": 52,
+          "text": "data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 8. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 9. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These"
+        },
+        {
+          "citation": "[3]",
+          "document_id": "5bacaff6-93a6-4ea4-8b81-d0d55e46d306",
+          "filename": "novatech_policy_009.txt",
+          "chunk_id": 49,
+          "text": "NOVATECH SOLUTIONS - OPERATIONS POLICY 009 Department: Machine Learning System: Fraud Detection Policy Topic: data retention Section 1. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 2. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 3. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents"
+        },
+        {
+          "citation": "[4]",
+          "document_id": "a66cf4c9-7864-4c8e-aae1-c5fc7d58ad21",
+          "filename": "novatech_policy_003.txt",
+          "chunk_id": 13,
+          "text": "NOVATECH SOLUTIONS - OPERATIONS POLICY 003 Department: Machine Learning System: Identity API Policy Topic: data retention Section 1. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 2. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 3. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents"
+        },
+        {
+          "citation": "[5]",
+          "document_id": "a66cf4c9-7864-4c8e-aae1-c5fc7d58ad21",
+          "filename": "novatech_policy_003.txt",
+          "chunk_id": 17,
+          "text": "minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 10. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 11. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine"
+        }
+      ],
+      "latency_ms": 5302.39,
+      "manual_review": null
+    },
+    {
+      "id": "UNKNOWN-0002",
+      "question": "What is the data retention period specified in OPS-9002?",
+      "answerable": false,
+      "expected_answer": "I could not find that information in the uploaded documents.",
+      "generated_answer": "The data retention period specified in OPS-9002 is 18 days, as stated in the document policy for the Identity API managed by Machine Learning. [1], [2]",
+      "expected_evidence": null,
+      "refused": false,
+      "references_valid": true,
+      "expected_evidence_cited": false,
+      "cited_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "a66cf4c9-7864-4c8e-aae1-c5fc7d58ad21",
+          "filename": "novatech_policy_003.txt",
+          "chunk_id": 16,
+          "text": "data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 8. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 9. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These"
+        },
+        {
+          "citation": "[2]",
+          "document_id": "5bacaff6-93a6-4ea4-8b81-d0d55e46d306",
+          "filename": "novatech_policy_009.txt",
+          "chunk_id": 52,
+          "text": "data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 8. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 9. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These"
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "a66cf4c9-7864-4c8e-aae1-c5fc7d58ad21",
+          "filename": "novatech_policy_003.txt",
+          "chunk_id": 16,
+          "text": "data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 8. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 9. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These"
+        },
+        {
+          "citation": "[2]",
+          "document_id": "5bacaff6-93a6-4ea4-8b81-d0d55e46d306",
+          "filename": "novatech_policy_009.txt",
+          "chunk_id": 52,
+          "text": "data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 8. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 9. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These"
+        },
+        {
+          "citation": "[3]",
+          "document_id": "5bacaff6-93a6-4ea4-8b81-d0d55e46d306",
+          "filename": "novatech_policy_009.txt",
+          "chunk_id": 49,
+          "text": "NOVATECH SOLUTIONS - OPERATIONS POLICY 009 Department: Machine Learning System: Fraud Detection Policy Topic: data retention Section 1. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 2. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents require acknowledgment within 14 minutes. New deployments begin with 14 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Fraud Detection managed by Machine Learning. Section 3. The Machine Learning team manages the Fraud Detection. This policy focuses on data retention. The Fraud Detection allows 190 API requests per minute. Operational records are retained for 24 days. Critical incidents"
+        },
+        {
+          "citation": "[4]",
+          "document_id": "a66cf4c9-7864-4c8e-aae1-c5fc7d58ad21",
+          "filename": "novatech_policy_003.txt",
+          "chunk_id": 13,
+          "text": "NOVATECH SOLUTIONS - OPERATIONS POLICY 003 Department: Machine Learning System: Identity API Policy Topic: data retention Section 1. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 2. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 3. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents"
+        },
+        {
+          "citation": "[5]",
+          "document_id": "a66cf4c9-7864-4c8e-aae1-c5fc7d58ad21",
+          "filename": "novatech_policy_003.txt",
+          "chunk_id": 17,
+          "text": "minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 10. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine Learning. Section 11. The Machine Learning team manages the Identity API. This policy focuses on data retention. The Identity API allows 130 API requests per minute. Operational records are retained for 18 days. Critical incidents require acknowledgment within 8 minutes. New deployments begin with 8 percent of production traffic. Engineers review monitoring dashboards, validate service health, record operational changes, and follow documented escalation procedures. These requirements apply specifically to the Identity API managed by Machine"
+        }
+      ],
+      "latency_ms": 1811.87,
+      "manual_review": null
+    }
+  ]
+}

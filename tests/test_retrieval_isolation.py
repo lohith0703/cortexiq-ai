@@ -1,4 +1,4 @@
-
+import re
 from unittest.mock import MagicMock, patch
 
 import pytest
@@ -14,7 +14,6 @@ USER_B = "user-b-456"
 
 
 def compile_sql(statement):
-    """Compile SQL so we can inspect its ownership filters."""
     return str(
         statement.compile(
             dialect=postgresql.dialect()
@@ -70,11 +69,11 @@ def test_semantic_search_filters_by_owner(mock_embedding):
     sql = compile_sql(statement)
 
     assert "owner_id" in sql
+
     assert USER_A in statement.compile(
         dialect=postgresql.dialect(),
         compile_kwargs={"literal_binds": True},
     ).string
-
 
 
 @patch(
@@ -91,18 +90,11 @@ def test_hybrid_search_filters_both_queries(mock_embedding):
         user_id=USER_A,
     )
 
-    # Hybrid search must execute two queries:
-    # 1. Semantic vector search
-    # 2. PostgreSQL full-text keyword search
     assert db.execute.call_count == 2
 
     for call in db.execute.call_args_list:
         statement = call.args[0]
 
-        # Compile using parameterized SQL.
-        # Do not use literal_binds=True because
-        # PostgreSQL REGCONFIG cannot render
-        # the "english" configuration as a literal.
         compiled = statement.compile(
             dialect=postgresql.dialect()
         )
@@ -110,13 +102,31 @@ def test_hybrid_search_filters_both_queries(mock_embedding):
         sql = str(compiled)
         parameters = compiled.params
 
-        # Verify ownership filtering is present.
-        assert "documents.owner_id" in sql
+        if len(call.args) > 1:
+            parameters = {
+                **parameters,
+                **call.args[1],
+            }
 
-        # Verify the current user's ID is passed
-        # as a bound SQL parameter.
-        assert USER_A in parameters.values()
+        owner_filter = re.search(
+            r"\b(documents|d)\.owner_id\s*=\s*"
+            r"%\((\w+)\)s",
+            sql,
+            re.IGNORECASE,
+        )
 
+        assert owner_filter is not None
+
+        table_name, parameter_name = owner_filter.groups()
+
+        if table_name.lower() == "d":
+            assert re.search(
+                r"\bJOIN\s+documents\s+(?:AS\s+)?d\b",
+                sql,
+                re.IGNORECASE,
+            )
+
+        assert parameters.get(parameter_name) == USER_A
 
 
 @patch("app.rag_service.hybrid_search")
