@@ -8,6 +8,37 @@
 
 ---
 
+## Engineering Benchmark Results
+
+Evaluated on a local Apple Silicon MacBook Air using PostgreSQL,
+pgvector, ONNX Runtime and Ollama Qwen2.5 3B.
+
+| Metric | Verified Result |
+|---|---:|
+| Indexed documents | 1,030 |
+| Indexed chunks | 2,180 |
+| Corpus scalability | 10x |
+| Held-out retrieval questions | 200 |
+| Recall@5 | 100% |
+| Hybrid retrieval p95 | 180.88 ms |
+| Reranked retrieval p95 | 376.05 ms |
+| Answer evaluation questions | 70 |
+| Answer accuracy | 88% |
+| Overall question-handling success | 91.43% |
+| Expected evidence citation rate | 96% |
+| Unknown-policy abstention | 100% (20/20) |
+| Answer pipeline p95 | 1.58 seconds |
+| Backend regression tests | 111/111 |
+
+These results were measured on a controlled synthetic corpus.
+The benchmark uses calibrated retrieval settings that differ
+from the default application configuration.
+
+See [Benchmark Report](docs/BENCHMARKS.md) for methodology,
+failure analysis, reproducibility instructions and limitations.
+
+---
+
 ## Overview
 
 CortexIQ AI is a deployed, full-stack document intelligence application that enables users to upload documents, retrieve relevant information, and interact with their knowledge through natural-language conversations.
@@ -33,7 +64,7 @@ The system integrates document processing, transformer-based embeddings, vector 
 
 ### 1. Document Knowledge Base
 
-- Upload and process supported PDF and DOCX documents.
+- Upload and process supported PDF, DOCX and TXT documents.
 - Extract text and divide documents into retrievable chunks.
 - Generate dense vector embeddings for document passages.
 - Store document metadata, chunks, and embeddings in PostgreSQL with pgvector.
@@ -308,7 +339,7 @@ The project does not claim benchmarked latency or throughput improvements withou
 
 **Trade-off:** Cross-encoder reranking introduces additional inference work but provides more detailed relevance scoring before passages are supplied to the LLM.
 
-**Outcome:** Implemented hybrid retrieval and reranking for document-grounded answer generation. Quantitative retrieval-quality benchmarking remains planned.
+**Outcome:** Implemented hybrid retrieval and reranking for document-grounded answer generation. Quantitative retrieval evaluation was completed using 200 held-out synthetic questions.
 
 ### 3. Grounded Generation and Citation Traceability
 
@@ -551,7 +582,7 @@ The experimental NLI tests validate application behavior and response handling r
 
 ## Current Development Status
 
-**Status: Deployed portfolio application with ongoing engineering improvements.**
+**Status: Portfolio application with completed local engineering evaluation and regression testing.**
 
 ### Implemented
 
@@ -571,34 +602,28 @@ The experimental NLI tests validate application behavior and response handling r
 - Vercel, Render, and Neon deployment
 - Automated backend tests
 
-### Planned Improvements
+### Completed Engineering Evaluation
 
-**Retrieval Evaluation**
-- Build a labeled retrieval evaluation dataset.
-- Measure Recall@K, MRR, and related ranking metrics.
-- Compare dense retrieval, hybrid retrieval, and reranking configurations.
+- Labeled synthetic retrieval evaluation corpus.
+- Dense, lexical, hybrid and reranked retrieval comparison.
+- Weighted reciprocal rank fusion calibration.
+- Identifier-aware evidence filtering.
+- Local structured evidence selection.
+- Answer accuracy and citation evaluation.
+- Insufficient-evidence and abstention testing.
+- PostgreSQL user-isolation regression testing.
+- Complete backend regression validation.
 
-**LLM Evaluation**
-- Evaluate answer relevance and faithfulness.
-- Measure citation correctness against supporting passages.
-- Test insufficient-evidence behavior.
+### Known Limitations
 
-**Performance Engineering**
-- Measure p50 and p95 API latency.
-- Benchmark embedding and reranking inference.
-- Evaluate concurrent request handling.
-- Explore caching and batching strategies.
+- Synthetic evaluation does not establish general-domain accuracy.
+- Lexical retrieval scans user-owned document chunks.
+- Answer accuracy and citation relevance targets were not fully met.
+- Production concurrency and cloud latency remain unbenchmarked.
+- Experimental NLI verification is not a factual correctness guarantee.
+- The public deployment has not undergone an independent security audit.
 
-**Reliability and Security**
-- Expand multi-user authorization tests.
-- Introduce rate limiting and resource quotas.
-- Add structured monitoring and observability.
-- Improve error handling and operational documentation.
-
-**Scalability**
-- Investigate asynchronous ingestion and background workers.
-- Explore retrieval indexing and query optimization.
-- Evaluate infrastructure options for higher traffic.
+These limitations define the scope of the completed portfolio project.
 
 ---
 

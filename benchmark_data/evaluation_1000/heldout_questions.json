@@ -1,0 +1,2402 @@
+[
+  {
+    "question": "When rolling out a new release under OPS-0222, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0222, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0222.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0001"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0428?",
+    "answer": "60 days",
+    "evidence": "Under policy OPS-0428, operational records must be retained for 60 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0428.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0002"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0615?",
+    "answer": "2100 requests per minute",
+    "evidence": "Policy OPS-0615 permits a maximum of 2100 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0615.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0003"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0625?",
+    "answer": "120 days",
+    "evidence": "Under policy OPS-0625, operational records must be retained for 120 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0625.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0004"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0763?",
+    "answer": "4600 requests per minute",
+    "evidence": "Policy OPS-0763 permits a maximum of 4600 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0763.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0005"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0981?",
+    "answer": "900 requests per minute",
+    "evidence": "Policy OPS-0981 permits a maximum of 900 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0981.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0006"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0206?",
+    "answer": "365 days",
+    "evidence": "Under policy OPS-0206, operational records must be retained for 365 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0206.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0007"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0329?",
+    "answer": "2700 requests per minute",
+    "evidence": "Policy OPS-0329 permits a maximum of 2700 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0329.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0008"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0716?",
+    "answer": "13 minutes",
+    "evidence": "Policy OPS-0716 requires critical incidents to be acknowledged within 13 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0716.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0009"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0737?",
+    "answer": "21 minutes",
+    "evidence": "Policy OPS-0737 requires critical incidents to be acknowledged within 21 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0737.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0010"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0670, what share of live traffic receives it initially?",
+    "answer": "20 percent",
+    "evidence": "Under policy OPS-0670, initial deployments receive 20 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0670.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0011"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0531?",
+    "answer": "2600 requests per minute",
+    "evidence": "Policy OPS-0531 permits a maximum of 2600 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0531.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0012"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0903?",
+    "answer": "365 days",
+    "evidence": "Under policy OPS-0903, operational records must be retained for 365 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0903.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0013"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0687?",
+    "answer": "8 minutes",
+    "evidence": "Policy OPS-0687 requires critical incidents to be acknowledged within 8 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0687.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0014"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0661, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0661, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0661.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0015"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0963?",
+    "answer": "2700 requests per minute",
+    "evidence": "Policy OPS-0963 permits a maximum of 2700 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0963.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0016"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0849?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0849, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0849.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0017"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0896?",
+    "answer": "90 days",
+    "evidence": "Under policy OPS-0896, operational records must be retained for 90 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0896.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0018"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0887?",
+    "answer": "1950 requests per minute",
+    "evidence": "Policy OPS-0887 permits a maximum of 1950 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0887.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0019"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0603?",
+    "answer": "2750 requests per minute",
+    "evidence": "Policy OPS-0603 permits a maximum of 2750 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0603.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0020"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0870?",
+    "answer": "60 days",
+    "evidence": "Under policy OPS-0870, operational records must be retained for 60 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0870.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0021"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0892?",
+    "answer": "250 requests per minute",
+    "evidence": "Policy OPS-0892 permits a maximum of 250 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0892.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0022"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0701?",
+    "answer": "250 requests per minute",
+    "evidence": "Policy OPS-0701 permits a maximum of 250 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0701.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0023"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0552?",
+    "answer": "4050 requests per minute",
+    "evidence": "Policy OPS-0552 permits a maximum of 4050 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0552.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0024"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0346?",
+    "answer": "4450 requests per minute",
+    "evidence": "Policy OPS-0346 permits a maximum of 4450 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0346.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0025"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0103?",
+    "answer": "2900 requests per minute",
+    "evidence": "Policy OPS-0103 permits a maximum of 2900 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0103.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0026"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0729, what share of live traffic receives it initially?",
+    "answer": "5 percent",
+    "evidence": "Under policy OPS-0729, initial deployments receive 5 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0729.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0027"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0183?",
+    "answer": "4500 requests per minute",
+    "evidence": "Policy OPS-0183 permits a maximum of 4500 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0183.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0028"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0214?",
+    "answer": "17 minutes",
+    "evidence": "Policy OPS-0214 requires critical incidents to be acknowledged within 17 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0214.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0029"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0395?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0395, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0395.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0030"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0937?",
+    "answer": "16 minutes",
+    "evidence": "Policy OPS-0937 requires critical incidents to be acknowledged within 16 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0937.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0031"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0201?",
+    "answer": "19 minutes",
+    "evidence": "Policy OPS-0201 requires critical incidents to be acknowledged within 19 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0201.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0032"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0561?",
+    "answer": "19 minutes",
+    "evidence": "Policy OPS-0561 requires critical incidents to be acknowledged within 19 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0561.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0033"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0112, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0112, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0112.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0034"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0935?",
+    "answer": "26 minutes",
+    "evidence": "Policy OPS-0935 requires critical incidents to be acknowledged within 26 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0935.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0035"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0802?",
+    "answer": "750 requests per minute",
+    "evidence": "Policy OPS-0802 permits a maximum of 750 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0802.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0036"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0603?",
+    "answer": "60 days",
+    "evidence": "Under policy OPS-0603, operational records must be retained for 60 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0603.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0037"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0796?",
+    "answer": "3800 requests per minute",
+    "evidence": "Policy OPS-0796 permits a maximum of 3800 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0796.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0038"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0422, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0422, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0422.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0039"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0316?",
+    "answer": "14 minutes",
+    "evidence": "Policy OPS-0316 requires critical incidents to be acknowledged within 14 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0316.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0040"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0507, what share of live traffic receives it initially?",
+    "answer": "20 percent",
+    "evidence": "Under policy OPS-0507, initial deployments receive 20 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0507.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0041"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0358?",
+    "answer": "650 requests per minute",
+    "evidence": "Policy OPS-0358 permits a maximum of 650 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0358.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0042"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0457?",
+    "answer": "120 days",
+    "evidence": "Under policy OPS-0457, operational records must be retained for 120 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0457.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0043"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0466?",
+    "answer": "120 days",
+    "evidence": "Under policy OPS-0466, operational records must be retained for 120 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0466.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0044"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0925?",
+    "answer": "22 minutes",
+    "evidence": "Policy OPS-0925 requires critical incidents to be acknowledged within 22 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0925.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0045"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0486?",
+    "answer": "20 minutes",
+    "evidence": "Policy OPS-0486 requires critical incidents to be acknowledged within 20 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0486.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0046"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0864, what share of live traffic receives it initially?",
+    "answer": "15 percent",
+    "evidence": "Under policy OPS-0864, initial deployments receive 15 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0864.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0047"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0626, what share of live traffic receives it initially?",
+    "answer": "5 percent",
+    "evidence": "Under policy OPS-0626, initial deployments receive 5 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0626.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0048"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0754?",
+    "answer": "120 days",
+    "evidence": "Under policy OPS-0754, operational records must be retained for 120 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0754.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0049"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0179?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0179, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0179.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0050"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0841?",
+    "answer": "23 minutes",
+    "evidence": "Policy OPS-0841 requires critical incidents to be acknowledged within 23 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0841.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0051"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0449?",
+    "answer": "4950 requests per minute",
+    "evidence": "Policy OPS-0449 permits a maximum of 4950 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0449.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0052"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0192, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0192, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0192.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0053"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0671, what share of live traffic receives it initially?",
+    "answer": "20 percent",
+    "evidence": "Under policy OPS-0671, initial deployments receive 20 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0671.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0054"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0651, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0651, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0651.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0055"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0400?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0400, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0400.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0056"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0395?",
+    "answer": "250 requests per minute",
+    "evidence": "Policy OPS-0395 permits a maximum of 250 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0395.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0057"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0569?",
+    "answer": "25 minutes",
+    "evidence": "Policy OPS-0569 requires critical incidents to be acknowledged within 25 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0569.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0058"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0245?",
+    "answer": "8 minutes",
+    "evidence": "Policy OPS-0245 requires critical incidents to be acknowledged within 8 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0245.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0059"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0998?",
+    "answer": "4600 requests per minute",
+    "evidence": "Policy OPS-0998 permits a maximum of 4600 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0998.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0060"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0761?",
+    "answer": "18 minutes",
+    "evidence": "Policy OPS-0761 requires critical incidents to be acknowledged within 18 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0761.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0061"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0821, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0821, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0821.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0062"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0834?",
+    "answer": "2750 requests per minute",
+    "evidence": "Policy OPS-0834 permits a maximum of 2750 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0834.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0063"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0692?",
+    "answer": "22 minutes",
+    "evidence": "Policy OPS-0692 requires critical incidents to be acknowledged within 22 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0692.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0064"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0417?",
+    "answer": "10 minutes",
+    "evidence": "Policy OPS-0417 requires critical incidents to be acknowledged within 10 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0417.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0065"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0126?",
+    "answer": "10 minutes",
+    "evidence": "Policy OPS-0126 requires critical incidents to be acknowledged within 10 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0126.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0066"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0969?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0969, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0969.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0067"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0828, what share of live traffic receives it initially?",
+    "answer": "15 percent",
+    "evidence": "Under policy OPS-0828, initial deployments receive 15 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0828.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0068"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0478?",
+    "answer": "2650 requests per minute",
+    "evidence": "Policy OPS-0478 permits a maximum of 2650 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0478.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0069"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0473?",
+    "answer": "8 minutes",
+    "evidence": "Policy OPS-0473 requires critical incidents to be acknowledged within 8 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0473.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0070"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0573?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0573, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0573.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0071"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0533?",
+    "answer": "18 minutes",
+    "evidence": "Policy OPS-0533 requires critical incidents to be acknowledged within 18 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0533.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0072"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0193, what share of live traffic receives it initially?",
+    "answer": "5 percent",
+    "evidence": "Under policy OPS-0193, initial deployments receive 5 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0193.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0073"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0509?",
+    "answer": "12 minutes",
+    "evidence": "Policy OPS-0509 requires critical incidents to be acknowledged within 12 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0509.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0074"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0700, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0700, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0700.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0075"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0668, what share of live traffic receives it initially?",
+    "answer": "20 percent",
+    "evidence": "Under policy OPS-0668, initial deployments receive 20 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0668.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0076"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0611?",
+    "answer": "13 minutes",
+    "evidence": "Policy OPS-0611 requires critical incidents to be acknowledged within 13 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0611.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0077"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0989?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0989, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0989.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0078"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0220?",
+    "answer": "120 days",
+    "evidence": "Under policy OPS-0220, operational records must be retained for 120 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0220.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0079"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0536?",
+    "answer": "3750 requests per minute",
+    "evidence": "Policy OPS-0536 permits a maximum of 3750 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0536.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0080"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0619?",
+    "answer": "600 requests per minute",
+    "evidence": "Policy OPS-0619 permits a maximum of 600 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0619.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0081"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0922, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0922, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0922.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0082"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0869?",
+    "answer": "365 days",
+    "evidence": "Under policy OPS-0869, operational records must be retained for 365 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0869.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0083"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0988?",
+    "answer": "1100 requests per minute",
+    "evidence": "Policy OPS-0988 permits a maximum of 1100 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0988.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0084"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0715?",
+    "answer": "3000 requests per minute",
+    "evidence": "Policy OPS-0715 permits a maximum of 3000 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0715.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0085"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0997?",
+    "answer": "6 minutes",
+    "evidence": "Policy OPS-0997 requires critical incidents to be acknowledged within 6 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0997.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0086"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0603, what share of live traffic receives it initially?",
+    "answer": "5 percent",
+    "evidence": "Under policy OPS-0603, initial deployments receive 5 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0603.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0087"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0508?",
+    "answer": "4600 requests per minute",
+    "evidence": "Policy OPS-0508 permits a maximum of 4600 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0508.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0088"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0638?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0638, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0638.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0089"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0365, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0365, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0365.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0090"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0965?",
+    "answer": "2050 requests per minute",
+    "evidence": "Policy OPS-0965 permits a maximum of 2050 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0965.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0091"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0531?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0531, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0531.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0092"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0678?",
+    "answer": "1300 requests per minute",
+    "evidence": "Policy OPS-0678 permits a maximum of 1300 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0678.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0093"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0591?",
+    "answer": "2300 requests per minute",
+    "evidence": "Policy OPS-0591 permits a maximum of 2300 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0591.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0094"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0626?",
+    "answer": "10 minutes",
+    "evidence": "Policy OPS-0626 requires critical incidents to be acknowledged within 10 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0626.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0095"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0631?",
+    "answer": "10 minutes",
+    "evidence": "Policy OPS-0631 requires critical incidents to be acknowledged within 10 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0631.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0096"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0126, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0126, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0126.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0097"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0690?",
+    "answer": "25 minutes",
+    "evidence": "Policy OPS-0690 requires critical incidents to be acknowledged within 25 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0690.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0098"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0330, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0330, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0330.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0099"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0885?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0885, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0885.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0100"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0233?",
+    "answer": "365 days",
+    "evidence": "Under policy OPS-0233, operational records must be retained for 365 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0233.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0101"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0938, what share of live traffic receives it initially?",
+    "answer": "15 percent",
+    "evidence": "Under policy OPS-0938, initial deployments receive 15 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0938.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0102"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0151?",
+    "answer": "60 days",
+    "evidence": "Under policy OPS-0151, operational records must be retained for 60 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0151.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0103"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0822?",
+    "answer": "2300 requests per minute",
+    "evidence": "Policy OPS-0822 permits a maximum of 2300 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0822.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0104"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0636, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0636, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0636.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0105"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0787?",
+    "answer": "1300 requests per minute",
+    "evidence": "Policy OPS-0787 permits a maximum of 1300 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0787.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0106"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0835?",
+    "answer": "3150 requests per minute",
+    "evidence": "Policy OPS-0835 permits a maximum of 3150 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0835.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0107"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0738?",
+    "answer": "365 days",
+    "evidence": "Under policy OPS-0738, operational records must be retained for 365 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0738.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0108"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0540?",
+    "answer": "3000 requests per minute",
+    "evidence": "Policy OPS-0540 permits a maximum of 3000 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0540.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0109"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0582?",
+    "answer": "14 minutes",
+    "evidence": "Policy OPS-0582 requires critical incidents to be acknowledged within 14 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0582.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0110"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0246, what share of live traffic receives it initially?",
+    "answer": "5 percent",
+    "evidence": "Under policy OPS-0246, initial deployments receive 5 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0246.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0111"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0594?",
+    "answer": "4450 requests per minute",
+    "evidence": "Policy OPS-0594 permits a maximum of 4450 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0594.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0112"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0335?",
+    "answer": "12 minutes",
+    "evidence": "Policy OPS-0335 requires critical incidents to be acknowledged within 12 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0335.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0113"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0971?",
+    "answer": "365 days",
+    "evidence": "Under policy OPS-0971, operational records must be retained for 365 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0971.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0114"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0225, what share of live traffic receives it initially?",
+    "answer": "5 percent",
+    "evidence": "Under policy OPS-0225, initial deployments receive 5 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0225.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0115"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0742?",
+    "answer": "2050 requests per minute",
+    "evidence": "Policy OPS-0742 permits a maximum of 2050 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0742.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0116"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0818?",
+    "answer": "600 requests per minute",
+    "evidence": "Policy OPS-0818 permits a maximum of 600 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0818.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0117"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0568, what share of live traffic receives it initially?",
+    "answer": "15 percent",
+    "evidence": "Under policy OPS-0568, initial deployments receive 15 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0568.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0118"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0791?",
+    "answer": "23 minutes",
+    "evidence": "Policy OPS-0791 requires critical incidents to be acknowledged within 23 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0791.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0119"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0581?",
+    "answer": "5000 requests per minute",
+    "evidence": "Policy OPS-0581 permits a maximum of 5000 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0581.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0120"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0832?",
+    "answer": "2400 requests per minute",
+    "evidence": "Policy OPS-0832 permits a maximum of 2400 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0832.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0121"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0659?",
+    "answer": "800 requests per minute",
+    "evidence": "Policy OPS-0659 permits a maximum of 800 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0659.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0122"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0358?",
+    "answer": "90 days",
+    "evidence": "Under policy OPS-0358, operational records must be retained for 90 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0358.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0123"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0674?",
+    "answer": "365 days",
+    "evidence": "Under policy OPS-0674, operational records must be retained for 365 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0674.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0124"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0512?",
+    "answer": "2400 requests per minute",
+    "evidence": "Policy OPS-0512 permits a maximum of 2400 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0512.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0125"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0786, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0786, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0786.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0126"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0416?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0416, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0416.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0127"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0662?",
+    "answer": "23 minutes",
+    "evidence": "Policy OPS-0662 requires critical incidents to be acknowledged within 23 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0662.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0128"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0919, what share of live traffic receives it initially?",
+    "answer": "15 percent",
+    "evidence": "Under policy OPS-0919, initial deployments receive 15 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0919.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0129"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0763?",
+    "answer": "13 minutes",
+    "evidence": "Policy OPS-0763 requires critical incidents to be acknowledged within 13 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0763.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0130"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0614, what share of live traffic receives it initially?",
+    "answer": "20 percent",
+    "evidence": "Under policy OPS-0614, initial deployments receive 20 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0614.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0131"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0816?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0816, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0816.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0132"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0591?",
+    "answer": "5 minutes",
+    "evidence": "Policy OPS-0591 requires critical incidents to be acknowledged within 5 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0591.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0133"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0925?",
+    "answer": "60 days",
+    "evidence": "Under policy OPS-0925, operational records must be retained for 60 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0925.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0134"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0544?",
+    "answer": "7 minutes",
+    "evidence": "Policy OPS-0544 requires critical incidents to be acknowledged within 7 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0544.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0135"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0308?",
+    "answer": "15 minutes",
+    "evidence": "Policy OPS-0308 requires critical incidents to be acknowledged within 15 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0308.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0136"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0402?",
+    "answer": "20 minutes",
+    "evidence": "Policy OPS-0402 requires critical incidents to be acknowledged within 20 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0402.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0137"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0952, what share of live traffic receives it initially?",
+    "answer": "5 percent",
+    "evidence": "Under policy OPS-0952, initial deployments receive 5 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0952.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0138"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0376?",
+    "answer": "9 minutes",
+    "evidence": "Policy OPS-0376 requires critical incidents to be acknowledged within 9 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0376.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0139"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0110?",
+    "answer": "30 minutes",
+    "evidence": "Policy OPS-0110 requires critical incidents to be acknowledged within 30 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0110.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0140"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0134, what share of live traffic receives it initially?",
+    "answer": "15 percent",
+    "evidence": "Under policy OPS-0134, initial deployments receive 15 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0134.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0141"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0254?",
+    "answer": "26 minutes",
+    "evidence": "Policy OPS-0254 requires critical incidents to be acknowledged within 26 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0254.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0142"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0772?",
+    "answer": "25 minutes",
+    "evidence": "Policy OPS-0772 requires critical incidents to be acknowledged within 25 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0772.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0143"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0712?",
+    "answer": "4100 requests per minute",
+    "evidence": "Policy OPS-0712 permits a maximum of 4100 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0712.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0144"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0570?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0570, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0570.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0145"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0923, what share of live traffic receives it initially?",
+    "answer": "15 percent",
+    "evidence": "Under policy OPS-0923, initial deployments receive 15 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0923.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0146"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0636?",
+    "answer": "5 minutes",
+    "evidence": "Policy OPS-0636 requires critical incidents to be acknowledged within 5 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0636.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0147"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0602?",
+    "answer": "24 minutes",
+    "evidence": "Policy OPS-0602 requires critical incidents to be acknowledged within 24 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0602.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0148"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0469?",
+    "answer": "1000 requests per minute",
+    "evidence": "Policy OPS-0469 permits a maximum of 1000 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0469.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0149"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0305?",
+    "answer": "4850 requests per minute",
+    "evidence": "Policy OPS-0305 permits a maximum of 4850 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0305.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0150"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0367?",
+    "answer": "22 minutes",
+    "evidence": "Policy OPS-0367 requires critical incidents to be acknowledged within 22 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0367.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0151"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0810?",
+    "answer": "20 minutes",
+    "evidence": "Policy OPS-0810 requires critical incidents to be acknowledged within 20 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0810.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0152"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0598?",
+    "answer": "60 days",
+    "evidence": "Under policy OPS-0598, operational records must be retained for 60 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0598.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0153"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0578, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0578, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0578.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0154"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0624?",
+    "answer": "1900 requests per minute",
+    "evidence": "Policy OPS-0624 permits a maximum of 1900 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0624.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0155"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0886?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0886, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0886.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0156"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0947?",
+    "answer": "90 days",
+    "evidence": "Under policy OPS-0947, operational records must be retained for 90 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0947.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0157"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0610?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0610, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0610.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0158"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0928?",
+    "answer": "22 minutes",
+    "evidence": "Policy OPS-0928 requires critical incidents to be acknowledged within 22 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0928.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0159"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0545?",
+    "answer": "3550 requests per minute",
+    "evidence": "Policy OPS-0545 permits a maximum of 3550 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0545.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0160"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0672?",
+    "answer": "90 days",
+    "evidence": "Under policy OPS-0672, operational records must be retained for 90 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0672.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0161"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0780, what share of live traffic receives it initially?",
+    "answer": "20 percent",
+    "evidence": "Under policy OPS-0780, initial deployments receive 20 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0780.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0162"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0135?",
+    "answer": "11 minutes",
+    "evidence": "Policy OPS-0135 requires critical incidents to be acknowledged within 11 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0135.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0163"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0952?",
+    "answer": "16 minutes",
+    "evidence": "Policy OPS-0952 requires critical incidents to be acknowledged within 16 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0952.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0164"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0398?",
+    "answer": "90 days",
+    "evidence": "Under policy OPS-0398, operational records must be retained for 90 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0398.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0165"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0425?",
+    "answer": "5 minutes",
+    "evidence": "Policy OPS-0425 requires critical incidents to be acknowledged within 5 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0425.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0166"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0569?",
+    "answer": "950 requests per minute",
+    "evidence": "Policy OPS-0569 permits a maximum of 950 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0569.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0167"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0932?",
+    "answer": "23 minutes",
+    "evidence": "Policy OPS-0932 requires critical incidents to be acknowledged within 23 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0932.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0168"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0201?",
+    "answer": "400 requests per minute",
+    "evidence": "Policy OPS-0201 permits a maximum of 400 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0201.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0169"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0549, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0549, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0549.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0170"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0806, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0806, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0806.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0171"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0904, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0904, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0904.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0172"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0628?",
+    "answer": "1300 requests per minute",
+    "evidence": "Policy OPS-0628 permits a maximum of 1300 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0628.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0173"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0366?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0366, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0366.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0174"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0564, what share of live traffic receives it initially?",
+    "answer": "15 percent",
+    "evidence": "Under policy OPS-0564, initial deployments receive 15 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0564.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0175"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0288?",
+    "answer": "22 minutes",
+    "evidence": "Policy OPS-0288 requires critical incidents to be acknowledged within 22 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0288.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0176"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0536, what share of live traffic receives it initially?",
+    "answer": "20 percent",
+    "evidence": "Under policy OPS-0536, initial deployments receive 20 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0536.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0177"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0846?",
+    "answer": "20 minutes",
+    "evidence": "Policy OPS-0846 requires critical incidents to be acknowledged within 20 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0846.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0178"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0166, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0166, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0166.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0179"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0765?",
+    "answer": "60 days",
+    "evidence": "Under policy OPS-0765, operational records must be retained for 60 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0765.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0180"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0373, what share of live traffic receives it initially?",
+    "answer": "25 percent",
+    "evidence": "Under policy OPS-0373, initial deployments receive 25 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0373.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0181"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0480?",
+    "answer": "120 days",
+    "evidence": "Under policy OPS-0480, operational records must be retained for 120 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0480.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0182"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0199, what share of live traffic receives it initially?",
+    "answer": "5 percent",
+    "evidence": "Under policy OPS-0199, initial deployments receive 5 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0199.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0183"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0300?",
+    "answer": "7 minutes",
+    "evidence": "Policy OPS-0300 requires critical incidents to be acknowledged within 7 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0300.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0184"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0866?",
+    "answer": "6 minutes",
+    "evidence": "Policy OPS-0866 requires critical incidents to be acknowledged within 6 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0866.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0185"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0978?",
+    "answer": "120 days",
+    "evidence": "Under policy OPS-0978, operational records must be retained for 120 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0978.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0186"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0522?",
+    "answer": "365 days",
+    "evidence": "Under policy OPS-0522, operational records must be retained for 365 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0522.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0187"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0250, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0250, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0250.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0188"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0561?",
+    "answer": "180 days",
+    "evidence": "Under policy OPS-0561, operational records must be retained for 180 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0561.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0189"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0115?",
+    "answer": "5 minutes",
+    "evidence": "Policy OPS-0115 requires critical incidents to be acknowledged within 5 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0115.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0190"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0195?",
+    "answer": "30 minutes",
+    "evidence": "Policy OPS-0195 requires critical incidents to be acknowledged within 30 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0195.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0191"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0101?",
+    "answer": "30 days",
+    "evidence": "Under policy OPS-0101, operational records must be retained for 30 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0101.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0192"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0563?",
+    "answer": "120 days",
+    "evidence": "Under policy OPS-0563, operational records must be retained for 120 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0563.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0193"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0695?",
+    "answer": "100 requests per minute",
+    "evidence": "Policy OPS-0695 permits a maximum of 100 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0695.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0194"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0660?",
+    "answer": "5000 requests per minute",
+    "evidence": "Policy OPS-0660 permits a maximum of 5000 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0660.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0195"
+  },
+  {
+    "question": "How quickly must an urgent service failure be acknowledged under OPS-0957?",
+    "answer": "20 minutes",
+    "evidence": "Policy OPS-0957 requires critical incidents to be acknowledged within 20 minutes.",
+    "category": "incident",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0957.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0196"
+  },
+  {
+    "question": "What is the data retention period specified in OPS-0186?",
+    "answer": "60 days",
+    "evidence": "Under policy OPS-0186, operational records must be retained for 60 days.",
+    "category": "retention",
+    "type": "direct",
+    "filename": "evaluation_policy_0186.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0197"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0725, what share of live traffic receives it initially?",
+    "answer": "20 percent",
+    "evidence": "Under policy OPS-0725, initial deployments receive 20 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0725.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0198"
+  },
+  {
+    "question": "When rolling out a new release under OPS-0913, what share of live traffic receives it initially?",
+    "answer": "10 percent",
+    "evidence": "Under policy OPS-0913, initial deployments receive 10 percent of production traffic.",
+    "category": "deployment",
+    "type": "paraphrased",
+    "filename": "evaluation_policy_0913.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0199"
+  },
+  {
+    "question": "What is the maximum number of API calls allowed per minute by OPS-0304?",
+    "answer": "3400 requests per minute",
+    "evidence": "Policy OPS-0304 permits a maximum of 3400 API requests per minute.",
+    "category": "rate_limit",
+    "type": "direct",
+    "filename": "evaluation_policy_0304.txt",
+    "relevant_chunk_indexes": [
+      0
+    ],
+    "id": "TEST-0200"
+  }
+]

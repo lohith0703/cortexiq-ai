@@ -1,0 +1,137 @@
+{
+  "model": "qwen2.5:3b",
+  "semantic_weight": 0.1,
+  "top_k": 5,
+  "planned_questions": 5,
+  "completed_questions": 5,
+  "results": [
+    {
+      "id": "TEST-0031",
+      "question": "How quickly must an urgent service failure be acknowledged under OPS-0937?",
+      "answerable": true,
+      "expected_answer": "16 minutes",
+      "generated_answer": "I could not find that information in the uploaded documents.",
+      "expected_evidence": "Policy OPS-0937 requires critical incidents to be acknowledged within 16 minutes.",
+      "refused": true,
+      "references_valid": false,
+      "expected_evidence_cited": false,
+      "cited_sources": [],
+      "retrieved_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "26e3f0ec-19cc-49ff-9883-675d98f4d0d1",
+          "filename": "evaluation_policy_0937.txt",
+          "chunk_id": 2053,
+          "text": "NOVATECH SOLUTIONS - OPS-0937 Ownership and scope The Customer Operations department owns the Identity Service. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0937, operational records must be retained for 60 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0937 permits a maximum of 750 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0937 requires critical incidents to be acknowledged within 16 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0937, initial deployments receive 10 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0937 run every 4 hours. Recovery procedures must be tested before"
+        },
+        {
+          "citation": "[2]",
+          "document_id": "26e3f0ec-19cc-49ff-9883-675d98f4d0d1",
+          "filename": "evaluation_policy_0937.txt",
+          "chunk_id": 2054,
+          "text": "rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0937 run every 4 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 30 days under policy OPS-0937. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        }
+      ],
+      "latency_ms": 5388.9,
+      "manual_review": null
+    },
+    {
+      "id": "TEST-0082",
+      "question": "When rolling out a new release under OPS-0922, what share of live traffic receives it initially?",
+      "answerable": true,
+      "expected_answer": "10 percent",
+      "generated_answer": "Initial deployments receive 10 percent of production traffic under policy OPS-0922. [1]",
+      "expected_evidence": "Under policy OPS-0922, initial deployments receive 10 percent of production traffic.",
+      "refused": false,
+      "references_valid": true,
+      "expected_evidence_cited": false,
+      "cited_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "b37ad277-17f8-4f4d-8773-044f1e4624dd",
+          "filename": "evaluation_policy_0922.txt",
+          "chunk_id": 2024,
+          "text": "and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0922 run every 6 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 90 days under policy OPS-0922. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "b37ad277-17f8-4f4d-8773-044f1e4624dd",
+          "filename": "evaluation_policy_0922.txt",
+          "chunk_id": 2024,
+          "text": "and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0922 run every 6 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 90 days under policy OPS-0922. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        },
+        {
+          "citation": "[2]",
+          "document_id": "b37ad277-17f8-4f4d-8773-044f1e4624dd",
+          "filename": "evaluation_policy_0922.txt",
+          "chunk_id": 2023,
+          "text": "NOVATECH SOLUTIONS - OPS-0922 Ownership and scope The Compliance department owns the Document Processing. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0922, operational records must be retained for 180 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0922 permits a maximum of 3550 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0922 requires critical incidents to be acknowledged within 7 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0922, initial deployments receive 10 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0922 run every 6 hours. Recovery procedures must be tested before major"
+        }
+      ],
+      "latency_ms": 2325.81,
+      "manual_review": null
+    },
+    {
+      "id": "TEST-0129",
+      "question": "When rolling out a new release under OPS-0919, what share of live traffic receives it initially?",
+      "answerable": true,
+      "expected_answer": "15 percent",
+      "generated_answer": "I could not find that information in the uploaded documents.",
+      "expected_evidence": "Under policy OPS-0919, initial deployments receive 15 percent of production traffic.",
+      "refused": true,
+      "references_valid": false,
+      "expected_evidence_cited": false,
+      "cited_sources": [],
+      "retrieved_sources": [
+        {
+          "citation": "[1]",
+          "document_id": "efe81e2e-5c91-4e60-9976-1460dc043cc9",
+          "filename": "evaluation_policy_0919.txt",
+          "chunk_id": 2018,
+          "text": "and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0919 run every 6 hours. Recovery procedures must be tested before major infrastructure changes. Backup failures generate alerts for the responsible operations team. Security and compliance Access permissions are reviewed every 60 days under policy OPS-0919. Service accounts follow least privilege principles. Privileged actions must be recorded in the audit trail."
+        },
+        {
+          "citation": "[2]",
+          "document_id": "efe81e2e-5c91-4e60-9976-1460dc043cc9",
+          "filename": "evaluation_policy_0919.txt",
+          "chunk_id": 2017,
+          "text": "NOVATECH SOLUTIONS - OPS-0919 Ownership and scope The Compliance department owns the Payments API. This policy defines operational responsibilities for service owners, engineers and incident responders. Exceptions require approval from the department lead. Data lifecycle Under policy OPS-0919, operational records must be retained for 30 days. Expired records are removed through scheduled maintenance workflows. Legal holds override normal deletion schedules. Access to archived records requires an approved business justification. Service capacity Policy OPS-0919 permits a maximum of 2750 API requests per minute. Clients exceeding the configured limit receive an HTTP 429 response. Consumers should implement exponential backoff and avoid immediate retries. Capacity changes require load testing. Incident management Policy OPS-0919 requires critical incidents to be acknowledged within 22 minutes. The assigned responder investigates service health, documents customer impact and coordinates mitigation. Incident reviews identify root causes and corrective actions after normal operations resume. Release management Under policy OPS-0919, initial deployments receive 15 percent of production traffic. Engineers monitor error rates and service latency before increasing traffic. Failed health checks trigger rollback to the previous stable release. Release decisions are recorded for audit purposes. Backup and recovery Backups for OPS-0919 run every 6 hours. Recovery procedures must be tested before major"
+        }
+      ],
+      "latency_ms": 3028.83,
+      "manual_review": null
+    },
+    {
+      "id": "UNKNOWN-0001",
+      "question": "What is the data retention period specified in OPS-9001?",
+      "answerable": false,
+      "expected_answer": "I could not find that information in the uploaded documents.",
+      "generated_answer": "I could not find that information in the uploaded documents.",
+      "expected_evidence": null,
+      "refused": true,
+      "references_valid": false,
+      "expected_evidence_cited": false,
+      "cited_sources": [],
+      "retrieved_sources": [],
+      "latency_ms": 228.9,
+      "manual_review": null
+    },
+    {
+      "id": "UNKNOWN-0002",
+      "question": "What is the data retention period specified in OPS-9002?",
+      "answerable": false,
+      "expected_answer": "I could not find that information in the uploaded documents.",
+      "generated_answer": "I could not find that information in the uploaded documents.",
+      "expected_evidence": null,
+      "refused": true,
+      "references_valid": false,
+      "expected_evidence_cited": false,
+      "cited_sources": [],
+      "retrieved_sources": [],
+      "latency_ms": 172.85,
+      "manual_review": null
+    }
+  ]
+}
